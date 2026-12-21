@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 35,
+  "catalogVersion": 36,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -298,6 +298,27 @@ window.PORTFOLIO_DATA = {
       "type": "game",
       "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/zombie-zone/",
       "image": "./zombie-zone/capa.webp"
+    },
+    {
+      "name": "Vale das Estrelas v2.0",
+      "category": "Jogos",
+      "filter": "jogos",
+      "desc": "Aventura de plataforma 2D autoral com pixel art, 63 moedas, inimigos, saltos, vidas e portal de vitória. Projeto educacional em JavaScript puro com controles para teclado e celular.",
+      "tags": [
+        "HTML5 Canvas",
+        "CSS3",
+        "JavaScript",
+        "Pixel art"
+      ],
+      "key": "valedasestrelas",
+      "title": "Vale das Estrelas v2.0",
+      "color": "#a9f2b1",
+      "light": "#315f6e",
+      "bg": "#152839",
+      "type": "game",
+      "id": "valedasestrelas",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/vale-das-estrelas/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/vale-das-estrelas/imagens/fundo.png"
     },
     {
       "id": "crudsembd",
