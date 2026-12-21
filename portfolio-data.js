@@ -8,7 +8,7 @@ window.PORTFOLIO_DATA = {
     "photo": "./media/1b2af518-b6ba-496a-9472-c107566e1319.jpg",
     "logo": "",
     "cv": "",
-    "email": "",
+    "email": "profpauloaires@gmail.com",
     "whatsapp": "",
     "linkedin": "",
     "instagram": "",
