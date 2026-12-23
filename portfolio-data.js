@@ -544,7 +544,7 @@ window.PORTFOLIO_DATA = {
       "name": "LogiSys — Gestão Logística Integrada",
       "category": "Sistemas de gestão",
       "filter": "sistemas",
-      "desc": "Sistema integrado de logística: controle de estoque WMS, movimentações, análise de Curva ABC e entregas com Google Maps. Acesso por conta Firebase cadastrada.",
+      "desc": "Sistema integrado de logística: controle de estoque WMS, movimentações, análise de Curva ABC e entregas com Google Maps. Modo aluno com 12 produtos fictícios, movimentações e 5 entregas. Login e senha: aluno. Acesso original Firebase preservado.",
       "tags": [
         "HTML",
         "CSS",
@@ -559,7 +559,7 @@ window.PORTFOLIO_DATA = {
       "light": "#24636c",
       "bg": "#112d3f",
       "type": "app",
-      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/logisys/",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/logisys/?modo=aluno",
       "image": "./logisys/capa.webp"
     },
     {
