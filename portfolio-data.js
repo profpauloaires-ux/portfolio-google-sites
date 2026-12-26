@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 37,
+  "catalogVersion": 38,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,29 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "PetShop Pro ERP 2027",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "ERP desktop para gestão de pet shops: clientes e pets, agenda, prontuário, estoque, compras, PDV, financeiro, segurança e auditoria. Desenvolvido em Java e MySQL; versão 1.0.0 preparada para homologação.",
+      "tags": [
+        "Java 21",
+        "JavaFX",
+        "MySQL",
+        "JDBC",
+        "Maven",
+        "ERP"
+      ],
+      "key": "petshopproerp2027",
+      "title": "PetShop Pro ERP 2027",
+      "color": "#5ee2c3",
+      "light": "#327774",
+      "bg": "#102f3a",
+      "type": "app",
+      "id": "petshopproerp2027",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/petshop-pro-erp-2027/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/petshop-pro-erp-2027/capa.webp"
+    },
     {
       "name": "RetroSound Pro 2027",
       "category": "Sistemas",
