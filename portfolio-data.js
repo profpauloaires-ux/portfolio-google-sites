@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 36,
+  "catalogVersion": 37,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,28 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "RetroSound Pro 2027",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "Reprodutor musical MP3 para Windows com identidade retrô, playlists, equalizador gráfico de 10 bandas, analisador de espectro FFT, biblioteca musical, capas de álbuns, favoritos, histórico e temas personalizados.",
+      "tags": [
+        "C#",
+        "WPF",
+        ".NET 10",
+        "NAudio",
+        "FFT"
+      ],
+      "key": "retrosoundpro2027",
+      "title": "RetroSound Pro 2027",
+      "color": "#6fe4d0",
+      "light": "#327774",
+      "bg": "#102b35",
+      "type": "app",
+      "id": "retrosoundpro2027",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/retrosound-pro-2027/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/retrosound-pro-2027/capa.webp"
+    },
     {
       "name": "Mérritos Office Suíte 2027",
       "category": "Sistemas",
