@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 38,
+  "catalogVersion": 39,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,29 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "Golden Cut Pro 2027",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "ERP desktop para barbearias: agenda, clientes, serviços, estoque, vendas, financeiro, comissões, CRM, fidelidade e inteligência gerencial. Versão 2.0.0 com auditoria e backup, preparada para homologação Windows.",
+      "tags": [
+        "VB.NET",
+        "Windows Forms",
+        ".NET 10",
+        "SQLite",
+        "ERP",
+        "Inno Setup"
+      ],
+      "key": "goldencutpro2027",
+      "title": "Golden Cut Pro 2027",
+      "color": "#e0b96b",
+      "light": "#6e5732",
+      "bg": "#182024",
+      "type": "app",
+      "id": "goldencutpro2027",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/golden-cut-pro-2027/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/golden-cut-pro-2027/capa.webp"
+    },
     {
       "name": "PetShop Pro ERP 2027",
       "category": "Sistemas",
