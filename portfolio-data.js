@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 39,
+  "catalogVersion": 40,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,30 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "Destino Certo Locadora Veicular",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "ERP desktop para gestão de locadoras de veículos: clientes, frota, reservas, vistorias, contratos, financeiro, BI, segurança e backup. Projeto Delphi 13 / Object Pascal, versão 1.0.0, preparado para homologação Windows.",
+      "tags": [
+        "Delphi 13",
+        "Object Pascal",
+        "VCL",
+        "FireDAC",
+        "SQLite",
+        "ERP",
+        "Inno Setup"
+      ],
+      "key": "destinocertolocadoraveicular",
+      "title": "Destino Certo Locadora Veicular",
+      "color": "#39d5c4",
+      "light": "#2e6978",
+      "bg": "#111f32",
+      "type": "app",
+      "id": "destinocertolocadoraveicular",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/destino-certo-locadora-veicular/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/destino-certo-locadora-veicular/capa.webp"
+    },
     {
       "name": "Golden Cut Pro 2027",
       "category": "Sistemas",
