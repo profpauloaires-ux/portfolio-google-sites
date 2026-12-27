@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 40,
+  "catalogVersion": 41,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,29 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "ParkControl 2027 v2.0",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "ERP desktop para gestão de estacionamentos: vagas, entradas e saídas, mensalistas, tarifas, financeiro, comprovantes, segurança e backup. C++17 e Win32, preparado para homologação Windows.",
+      "tags": [
+        "C++17",
+        "Win32",
+        "SQLite",
+        "PDF",
+        "CSV",
+        "Inno Setup"
+      ],
+      "key": "parkcontrol2027",
+      "title": "ParkControl 2027 v2.0",
+      "color": "#5ee2cc",
+      "light": "#2e6978",
+      "bg": "#102b3c",
+      "type": "app",
+      "id": "parkcontrol2027",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/parkcontrol-2027/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/parkcontrol-2027/capa.webp"
+    },
     {
       "name": "Destino Certo Locadora Veicular",
       "category": "Sistemas",
