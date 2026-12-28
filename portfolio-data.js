@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 42,
+  "catalogVersion": 43,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,31 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "AutoFlow Pro 2027",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "Plataforma web full stack para automação de processos e integrações: criação e execução de fluxos, webhooks, monitoramento, auditoria e gerenciamento de usuários. Versão 1.0.0 com implantação local documentada e homologação Windows/Docker pendente.",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker Compose",
+        "n8n",
+        "Webhooks"
+      ],
+      "key": "autoflowpro2027",
+      "title": "AutoFlow Pro 2027",
+      "color": "#5ee2cc",
+      "light": "#2e6978",
+      "bg": "#102b3c",
+      "type": "app",
+      "id": "autoflowpro2027",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/autoflow-pro-2027/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/autoflow-pro-2027/capa.webp"
+    },
     {
       "name": "Business ERP Pro 2027 v1.0",
       "category": "Sistemas",
