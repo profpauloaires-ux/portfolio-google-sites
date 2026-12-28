@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 41,
+  "catalogVersion": 42,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,30 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "Business ERP Pro 2027 v1.0",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "ERP desktop integrado para clientes, fornecedores, compras, vendas, estoque, financeiro e Business Intelligence. Desenvolvido em VBA com Excel, UserForms, ADO e Microsoft Access; código e documentação concluídos, com homologação Windows pendente.",
+      "tags": [
+        "VBA",
+        "Excel",
+        "UserForms",
+        "Microsoft Access",
+        "ADO",
+        "SQL",
+        "BI"
+      ],
+      "key": "businesserppro2027",
+      "title": "Business ERP Pro 2027",
+      "color": "#32d6b4",
+      "light": "#2e6978",
+      "bg": "#10263d",
+      "type": "app",
+      "id": "businesserppro2027",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/business-erp-pro-2027/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/business-erp-pro-2027/capa.webp"
+    },
     {
       "name": "ParkControl 2027 v2.0",
       "category": "Sistemas",
