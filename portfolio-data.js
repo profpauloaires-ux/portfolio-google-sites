@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 44,
+  "catalogVersion": 45,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,35 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "name": "Meu Profissional 2027",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "Marketplace de serviços locais que conecta clientes a eletricistas, técnicos de informática, encanadores e outros profissionais. Busca, orçamentos, contratação, agenda, chat, avaliações, pagamentos simulados e gestão administrativa. MVP funcional 1.0.0 com validação local.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Vite",
+        "PostgreSQL",
+        "PGlite",
+        "PDFKit",
+        "Playwright",
+        "Business Intelligence",
+        "Google Maps API",
+        "Docker"
+      ],
+      "key": "meuprofissional2027",
+      "title": "Meu Profissional 2027",
+      "color": "#5ee2cc",
+      "light": "#2e6978",
+      "bg": "#102b3c",
+      "type": "app",
+      "id": "meuprofissional2027",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/meu-profissional-2027/",
+      "image": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/meu-profissional-2027/capa.webp"
+    },
     {
       "name": "Professor Digital Pro 2027",
       "category": "Desenvolvimento mobile",
