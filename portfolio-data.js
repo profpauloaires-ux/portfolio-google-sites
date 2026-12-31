@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "catalogVersion": 45,
+  "catalogVersion": 48,
   "profile": {
     "name": "Paulo Aires",
     "role": "Engenheiro de Software | Professor",
@@ -16,6 +16,90 @@ window.PORTFOLIO_DATA = {
     "accent": "#7593fb"
   },
   "projects": [
+    {
+      "id": "livedetection",
+      "key": "livedetection",
+      "name": "Live Detection",
+      "title": "Live Detection",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "Sistema de visão computacional para detecção de objetos e sombras em tempo real. Integra webcam, vídeo, câmera IP/RTSP e análise de imagens com YOLOv8, OpenCV e painel web local em português.",
+      "tags": [
+        "Python",
+        "OpenCV",
+        "Flask",
+        "YOLOv8",
+        "Ultralytics",
+        "NumPy",
+        "PyTorch",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "API REST"
+      ],
+      "color": "#71dcff",
+      "light": "#146b8b",
+      "bg": "#10243c",
+      "type": "app",
+      "github": "",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/live-detection/",
+      "image": ""
+    },
+    {
+      "id": "connectedusocial2027",
+      "key": "connectedusocial2027",
+      "name": "ConnectEdu Social 2027",
+      "title": "ConnectEdu Social 2027",
+      "category": "Desenvolvimento web",
+      "filter": "desenvolvimento",
+      "desc": "Rede social educacional original para alunos de desenvolvimento web: perfis, feed, conexões, mensagens, stories, grupos, denúncias e gestão administrativa. Entrega didática v1.0.0, com 24 tabelas e validação PHP/MySQL em ambiente real pendente.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "PHP",
+        "MySQL",
+        "PDO",
+        "MVC",
+        "RBAC",
+        "XAMPP"
+      ],
+      "color": "#d8f08a",
+      "light": "#237458",
+      "bg": "#143f31",
+      "type": "app",
+      "github": "",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/connectedu-social-2027/",
+      "image": ""
+    },
+    {
+      "id": "cybercontrolpro2027",
+      "key": "cybercontrolpro2027",
+      "name": "CyberControl Pro 2027",
+      "title": "CyberControl Pro 2027",
+      "category": "Sistemas",
+      "filter": "sistemas",
+      "desc": "Central educacional de gestão de ativos fictícios e atendimento: inventário, indicadores simulados, alertas, chamados, patrimônio, relatórios, comunicados, mapa e segurança local. Versão 1.0.0 RC1 em homologação Windows.",
+      "tags": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "WPF",
+        "XAML",
+        "SQLite",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "PowerShell"
+      ],
+      "color": "#6ee4dc",
+      "light": "#147a87",
+      "bg": "#10243c",
+      "type": "app",
+      "github": "",
+      "demo": "https://paulo-aires-portfolio.sturdymidge128.chatgpt.site/cybercontrol-pro-2027/",
+      "image": ""
+    },
     {
       "name": "Meu Profissional 2027",
       "category": "Sistemas",
